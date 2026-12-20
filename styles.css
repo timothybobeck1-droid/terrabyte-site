@@ -121,3 +121,6 @@ h1, h2, h3 { font-family: var(--display); margin: 0; }
 .src:hover { color: #fff; }
 .water-more { margin: 32px 0 0; font-size: 15px; color: #CDBBA5; line-height: 1.6; max-width: 820px; }
 .water-more a { color: var(--blush); text-decoration: underline; text-underline-offset: 3px; }
+
+.pricing-cta { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; background: #FBF7F0; border: 1px solid #E0D3C0; border-radius: 10px; padding: 32px; }
+.pricing-cta p { margin: 0; flex: 1 1 420px; font-size: 20px; line-height: 1.5; color: var(--soil); }
