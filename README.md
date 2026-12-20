@@ -1,9 +1,17 @@
 # terrabytesensor.com
 
-Static marketing site for TerraByte, a wireless soil moisture sensor. "Data from the ground up."
+Static marketing site for TerraByte, a solar-powered soil moisture sensor. "Data from the ground up."
 
-- `index.html`, `styles.css`, `favicon.svg`: the site. No build step.
-- `images/`: public-domain USDA photos (Reiter Berry Farms, Watsonville; Leafy Greens, Salinas Valley) via Wikimedia Commons.
+## Editing
+
+All page copy (English and Spanish) lives in `build.py`. Edit it, then run:
+
+    python3 build.py
+
+That regenerates `index.html`, `privacy.html`, `thanks.html` and the Spanish pages in `es/`. Commit the generated files too: GitHub Pages serves them as-is, with no build step.
+
+- `styles.css`, `favicon.svg`, `images/`: shared by both languages.
+- English is the default (`/`); Spanish is at `/es/`. Each page links to its other-language version.
+- The contact form posts to FormSubmit, which forwards to terrabytesensor@gmail.com. The first submission sends an activation email to that inbox that must be confirmed once.
+- Photos: public-domain USDA photos via Wikimedia Commons.
 - `CNAME`: custom domain for GitHub Pages.
-
-Placeholders to fill: `[YOUR PRICE]` in Pricing, (demo requests go to terrabytesensor@gmail.com).

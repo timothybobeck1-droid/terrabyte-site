@@ -124,3 +124,40 @@ h1, h2, h3 { font-family: var(--display); margin: 0; }
 
 .pricing-cta { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; background: #FBF7F0; border: 1px solid #E0D3C0; border-radius: 10px; padding: 32px; }
 .pricing-cta p { margin: 0; flex: 1 1 420px; font-size: 20px; line-height: 1.5; color: var(--soil); }
+
+/* Language switch */
+.nav nav a.lang { border: 1px solid rgba(244,237,226,0.5); border-radius: 6px; padding: 8px 12px; color: var(--cream); }
+.nav nav a.lang:hover { background: rgba(244,237,226,0.12); }
+
+/* Specs */
+.specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+.spec { background: #FBF7F0; border: 1px solid #E0D3C0; border-radius: 10px; padding: 28px; }
+.spec h3 { font-size: 22px; font-weight: 800; }
+.spec p { margin: 8px 0 0; color: var(--text-muted); line-height: 1.6; }
+
+/* About */
+.about { background: #EADFCD; padding: 88px 0; }
+.about-inner { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px 64px; align-items: start; }
+.about h2 { font-size: clamp(34px, 4vw, 48px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; }
+.about-copy p { margin: 0 0 16px; font-size: 19px; line-height: 1.65; color: var(--soil); }
+
+/* Contact form */
+.contact-inner { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px 64px; align-items: start; }
+.contact-alt a { color: var(--blush); text-decoration: underline; text-underline-offset: 3px; }
+.form { background: var(--soil-2); border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label { font-size: 14px; font-weight: 600; color: var(--light-muted); }
+.field input, .field textarea { font: inherit; font-size: 16px; color: var(--soil); background: #FBF7F0; border: 1px solid #CDBBA5; border-radius: 6px; padding: 12px 14px; }
+.field input:focus, .field textarea:focus { outline: 3px solid var(--blush); outline-offset: 1px; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.consent { margin: 0; font-size: 13px; color: #CDBBA5; }
+.consent a { color: var(--blush); text-decoration: underline; }
+.form .btn { border: 0; cursor: pointer; align-self: flex-start; font-family: inherit; }
+
+/* Simple pages (privacy, thanks) */
+.page-top { background: var(--soil); }
+.page { max-width: 820px; padding-top: 64px; padding-bottom: 80px; }
+.page h1 { font-size: clamp(40px, 5vw, 60px); font-weight: 800; letter-spacing: -0.02em; line-height: 1; margin-bottom: 24px; }
+.page h2 { font-size: 24px; font-weight: 800; margin: 32px 0 8px; }
+.page p, .page li { font-size: 17px; line-height: 1.65; color: var(--soil); }
+.page-lede { font-size: 20px; }
