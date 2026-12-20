@@ -6,4 +6,4 @@ Static marketing site for TerraByte, a wireless soil moisture sensor. "Data from
 - `images/`: public-domain USDA photos (Reiter Berry Farms, Watsonville; Leafy Greens, Salinas Valley) via Wikimedia Commons.
 - `CNAME`: custom domain for GitHub Pages.
 
-Placeholders to fill: `[YOUR PRICE]` in Pricing, and the demo email (`hello@terrabytesensor.com`) in the contact section.
+Placeholders to fill: `[YOUR PRICE]` in Pricing, (demo requests go to terrabytesensor@gmail.com).
