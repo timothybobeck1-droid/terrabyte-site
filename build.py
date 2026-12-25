@@ -76,6 +76,36 @@ EN = dict(
         ("Alerts planned", "A text or phone notification when a block crosses its dry level."),
         ("App coming soon", "A full app with a map of every block and per-crop settings is on the way."),
     ],
+    ver_eyebrow="Two versions",
+    ver_h2="One for the field. One for the windowsill.",
+    ver_intro="TerraByte started with houseplants and grew into a tool for farms. The two versions share the idea of reading moisture at the roots, and little else. Growers come first.",
+    ver_labels=["Made for", "Where it goes", "How you read it", "Settings", "Alerts", "Power", "Status"],
+    ver_g_tag="For growers", ver_g_title="The field sensor",
+    ver_g_sub="Many sensors across a farm, so a crew knows which blocks to water.",
+    ver_g=[
+        "Commercial beds and blocks, from strawberries to lettuce.",
+        "In the bed at root depth, outdoors all season.",
+        "Every block on one screen, with a map of your blocks. App coming soon.",
+        "A dry level for each crop and block.",
+        "Planned: a text or phone notification when a block is dry.",
+        "Designed for solar.",
+        "Field trial first. Not on sale yet.",
+    ],
+    ver_g_btn="Join the field trial",
+    ver_h_tag="For house plants", ver_h_title="The home sensor",
+    ver_h_sub="One small sensor in a pot, so you know when to water.",
+    ver_h=[
+        "Pots and planters at home.",
+        "In the pot, indoors or on the patio.",
+        "A light on the sensor shows when to water. A phone app is planned.",
+        "Choose the kind of plant.",
+        "A glance at the light. No texts and no map.",
+        "A small battery.",
+        "Planned after the grower version. Not on sale yet.",
+    ],
+    ver_h_btn="Tell us you&#8217;re interested",
+    l_who="I am a",
+    who_opts=["Grower", "House plant owner", "Other"],
     about_eyebrow="About",
     about_h2="Built by someone who saw the problem up close.",
     about=[
@@ -156,6 +186,36 @@ ES = dict(
         ("Alertas previstas", "Un mensaje de texto o una notificación cuando un bloque llegue a su nivel de sequedad."),
         ("App próximamente", "Viene en camino una app completa con un mapa de cada bloque y ajustes por cultivo."),
     ],
+    ver_eyebrow="Dos versiones",
+    ver_h2="Una para el campo. Otra para la ventana.",
+    ver_intro="TerraByte empezó con plantas de casa y creció hasta ser una herramienta para el campo. Las dos versiones comparten la idea de medir la humedad en la raíz, y poco más. Primero van los agricultores.",
+    ver_labels=["Hecho para", "Dónde va", "Cómo se lee", "Ajustes", "Alertas", "Energía", "Estado"],
+    ver_g_tag="Para agricultores", ver_g_title="El sensor de campo",
+    ver_g_sub="Muchos sensores en todo el rancho, para que la cuadrilla sepa qué bloques regar.",
+    ver_g=[
+        "Camas y bloques comerciales, desde fresas hasta lechuga.",
+        "En la cama, a la profundidad de la raíz, al aire libre toda la temporada.",
+        "Todos los bloques en una pantalla, con un mapa de sus bloques. App próximamente.",
+        "Un nivel de sequedad para cada cultivo y bloque.",
+        "Previsto: un mensaje de texto o una notificación cuando un bloque esté seco.",
+        "Diseñado para energía solar.",
+        "Primero la prueba de campo. Aún no está a la venta.",
+    ],
+    ver_g_btn="Únase a la prueba de campo",
+    ver_h_tag="Para plantas de casa", ver_h_title="El sensor para el hogar",
+    ver_h_sub="Un sensor pequeño en la maceta, para saber cuándo regar.",
+    ver_h=[
+        "Macetas y jardineras en casa.",
+        "En la maceta, dentro de casa o en el patio.",
+        "Una luz en el sensor indica cuándo regar. Está prevista una app para el teléfono.",
+        "Elija el tipo de planta.",
+        "Un vistazo a la luz. Sin mensajes de texto ni mapa.",
+        "Una batería pequeña.",
+        "Previsto después de la versión para agricultores. Aún no está a la venta.",
+    ],
+    ver_h_btn="Díganos que le interesa",
+    l_who="Soy",
+    who_opts=["Agricultor", "Dueño de plantas de casa", "Otro"],
     about_eyebrow="Nosotros",
     about_h2="Hecho por alguien que vio el problema de cerca.",
     about=[
@@ -185,10 +245,10 @@ ES = dict(
 
 PRIVACY = {
     "en": f"""
-<p><strong>Effective December 20, 2026.</strong> TerraByte is a sole proprietorship based in California. This notice explains what information this website collects and what we do with it.</p>
+<p><strong>Effective December 24, 2026.</strong> TerraByte is a sole proprietorship based in California. This notice explains what information this website collects and what we do with it.</p>
 <h2>What we collect</h2>
 <ul>
-<li><strong>Information you send us.</strong> If you use the contact form or email us, we receive what you provide: your name, email address, and, if you choose, your phone number, what you grow, your acreage, and your message.</li>
+<li><strong>Information you send us.</strong> If you use the contact form or email us, we receive what you provide: your name, email address, and, if you choose, your phone number, whether you are a grower or a house plant owner, what you grow, your acreage, and your message.</li>
 <li><strong>Basic technical data.</strong> Like most websites, our hosting provider (GitHub Pages) and our font provider (Google Fonts) may record your IP address and browser details when you load a page, to deliver and secure the site. We do not use cookies, analytics or advertising trackers.</li>
 </ul>
 <h2>How we use it</h2>
@@ -211,10 +271,10 @@ PRIVACY = {
 <p>Questions? Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 """,
     "es": f"""
-<p><strong>Vigente desde el 20 de diciembre de 2026.</strong> TerraByte es una empresa individual con sede en California. Este aviso explica qué información recoge este sitio web y qué hacemos con ella.</p>
+<p><strong>Vigente desde el 24 de diciembre de 2026.</strong> TerraByte es una empresa individual con sede en California. Este aviso explica qué información recoge este sitio web y qué hacemos con ella.</p>
 <h2>Qué recogemos</h2>
 <ul>
-<li><strong>La información que usted nos envía.</strong> Si usa el formulario de contacto o nos escribe un correo, recibimos lo que nos da: su nombre, su correo electrónico y, si lo desea, su teléfono, lo que cultiva, sus acres y su mensaje.</li>
+<li><strong>La información que usted nos envía.</strong> Si usa el formulario de contacto o nos escribe un correo, recibimos lo que nos da: su nombre, su correo electrónico y, si lo desea, su teléfono, si es agricultor o dueño de plantas de casa, lo que cultiva, sus acres y su mensaje.</li>
 <li><strong>Datos técnicos básicos.</strong> Como la mayoría de los sitios web, nuestro proveedor de alojamiento (GitHub Pages) y nuestro proveedor de tipografías (Google Fonts) pueden registrar su dirección IP y datos de su navegador al cargar una página, para entregar y proteger el sitio. No usamos cookies, analítica ni rastreadores publicitarios.</li>
 </ul>
 <h2>Cómo la usamos</h2>
@@ -316,6 +376,9 @@ def home(t):
     specs = "\n".join(
         f'    <div class="spec"><h3>{a}</h3><p>{b}</p></div>' for a, b in t["specs"])
     about = "\n".join(f"      <p>{x}</p>" for x in t["about"])
+    def ver_rows(vals):
+        return "\n".join(f"        <div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in zip(t["ver_labels"], vals))
+    who = "".join(f'<option value="{o}">{o}</option>' for o in t["who_opts"])
     next_url = f"{SITE}/{'es/' if t['lang'] == 'es' else ''}{t['thanks']}"
     return head(t, t["title"], "home") + f"""
 <a class="skip" href="#main">{t['skip']}</a>
@@ -405,6 +468,32 @@ def home(t):
   </div>
 </section>
 
+<section class="wrap section" id="versions">
+  <p class="eyebrow">{t['ver_eyebrow']}</p>
+  <h2>{t['ver_h2']}</h2>
+  <p class="ver-intro">{t['ver_intro']}</p>
+  <div class="versions">
+    <article class="version version-grower">
+      <p class="eyebrow eyebrow-light">{t['ver_g_tag']}</p>
+      <h3>{t['ver_g_title']}</h3>
+      <p class="ver-sub">{t['ver_g_sub']}</p>
+      <dl>
+{ver_rows(t['ver_g'])}
+      </dl>
+      <a class="btn btn-accent" href="#contact">{t['ver_g_btn']}</a>
+    </article>
+    <article class="version version-home">
+      <p class="eyebrow">{t['ver_h_tag']}</p>
+      <h3>{t['ver_h_title']}</h3>
+      <p class="ver-sub">{t['ver_h_sub']}</p>
+      <dl>
+{ver_rows(t['ver_h'])}
+      </dl>
+      <a class="btn btn-outline" href="#contact">{t['ver_h_btn']}</a>
+    </article>
+  </div>
+</section>
+
 <section class="about" id="about">
   <div class="wrap about-inner">
     <div>
@@ -441,6 +530,7 @@ def home(t):
       <div class="field"><label for="f-name">{t['l_name']}</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
       <div class="field"><label for="f-email">{t['l_email']}</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
       <div class="field"><label for="f-phone">{t['l_phone']}</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+      <div class="field"><label for="f-who">{t['l_who']}</label><select id="f-who" name="i_am_a">{who}</select></div>
       <div class="field"><label for="f-crops">{t['l_crops']}</label><input id="f-crops" name="crops_and_acres" type="text"></div>
       <div class="field"><label for="f-message">{t['l_message']}</label><textarea id="f-message" name="message" rows="5" required></textarea></div>
       <p class="consent">{t['consent_html'].format(privacy=t['privacy'])}</p>
