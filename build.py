@@ -118,10 +118,10 @@ EN = dict(
     l_who="I am a",
     who_opts=["Grower", "House plant owner", "Lawn owner", "Other"],
     about_eyebrow="About",
-    about_h2="Built by someone who saw the problem up close.",
+    about_h2="Built to save water and help things grow.",
     about=[
-        "Tim built the first TerraByte sensor in 2022 for something much smaller than a farm: keeping houseplants alive at home.",
-        "When he moved to Monterey in 2025, he saw the real water problems local growers face every season, and how much is riding on every irrigation call. He realized the same idea could do far more good in the field, so he rebuilt TerraByte for commercial growers.",
+        "TerraByte exists to help farmers, botanists and lawn enthusiasts save water, beautify their landscapes and feed the American dream.",
+        "Tim, its founder, is an Army veteran with an electrical engineering background in aerospace. He started TerraByte to support America as the breadbasket of the world.",
     ],
     pricing_eyebrow="Pricing",
     pricing_h2="Start with one block. Grow from there.",
@@ -239,10 +239,10 @@ ES = dict(
     l_who="Soy",
     who_opts=["Agricultor", "Dueño de plantas de casa", "Dueño de césped", "Otro"],
     about_eyebrow="Nosotros",
-    about_h2="Hecho por alguien que vio el problema de cerca.",
+    about_h2="Hecho para ahorrar agua y ayudar a que todo crezca.",
     about=[
-        "Tim construyó el primer sensor TerraByte en 2022 para algo mucho más pequeño que una granja: mantener vivas las plantas de su casa.",
-        "Cuando se mudó a Monterey en 2025, vio los problemas reales de agua que enfrentan los agricultores locales cada temporada, y todo lo que está en juego en cada decisión de riego. Se dio cuenta de que la misma idea podía hacer mucho más bien en el campo, así que rediseñó TerraByte para agricultores comerciales.",
+        "TerraByte existe para ayudar a agricultores, botánicos y aficionados al césped a ahorrar agua, embellecer sus jardines y alimentar el sueño americano.",
+        "Tim, su fundador, es veterano del Ejército de los Estados Unidos y tiene formación en ingeniería eléctrica en el sector aeroespacial. Fundó TerraByte para apoyar a Estados Unidos como el granero del mundo.",
     ],
     pricing_eyebrow="Precios",
     pricing_h2="Empiece con un bloque. Crezca desde ahí.",
@@ -267,7 +267,7 @@ ES = dict(
 
 PRIVACY = {
     "en": f"""
-<p><strong>Effective December 25, 2026.</strong> TerraByte is a sole proprietorship based in California. This notice explains what information this website collects and what we do with it.</p>
+<p><strong>Effective December 25, 2026.</strong> This notice explains what information the TerraByte website collects and what we do with it.</p>
 <h2>What we collect</h2>
 <ul>
 <li><strong>Information you send us.</strong> If you use the contact form or email us, we receive what you provide: your name, email address, and, if you choose, your phone number, whether you are a grower, a house plant owner or a lawn owner, what you grow, your acreage, and your message.</li>
@@ -293,7 +293,7 @@ PRIVACY = {
 <p>Questions? Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 """,
     "es": f"""
-<p><strong>Vigente desde el 25 de diciembre de 2026.</strong> TerraByte es una empresa individual con sede en California. Este aviso explica qué información recoge este sitio web y qué hacemos con ella.</p>
+<p><strong>Vigente desde el 25 de diciembre de 2026.</strong> Este aviso explica qué información recoge el sitio web de TerraByte y qué hacemos con ella.</p>
 <h2>Qué recogemos</h2>
 <ul>
 <li><strong>La información que usted nos envía.</strong> Si usa el formulario de contacto o nos escribe un correo, recibimos lo que nos da: su nombre, su correo electrónico y, si lo desea, su teléfono, si es agricultor, dueño de plantas de casa o dueño de césped, lo que cultiva, sus acres y su mensaje.</li>
